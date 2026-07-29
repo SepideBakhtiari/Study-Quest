@@ -1,0 +1,414 @@
+.nav {
+    background: linear-gradient(#06157296, #0a2455, #3c0e47);
+}
+
+.nav-link{
+    color: white;
+}
+.nav-link:hover{
+    color: #cab9dd !important;
+}
+
+.logo{
+    
+    width: 30px;
+    height:30px;
+}
+
+body{
+
+   background:linear-gradient(#f8faffee, #e4d5f1, #beafff);
+}
+
+.wellcome-box{
+   color: white;
+   display:flex;
+   justify-self:center;
+   text-align: center;
+   background:linear-gradient(#06157296, #1d335c, #4c2b55);
+   border-radius: 17px;
+   margin-top:38px;
+   padding:16px;
+   width:fit-content;
+}
+
+.wellcome-boxx{
+   color: white;
+   font-size:13px;
+   display:flex;
+   justify-self:center;
+   text-align: center;
+   background:linear-gradient(#2f366496, #1d335c, #4c2b55);
+   border-radius: 19px;
+   margin-top:10px;
+   padding: 4px;
+   width:fit-content;
+}
+
+dl, ol, ul {
+    margin-top: 0;
+    margin-bottom: 1rem;
+    color: black;
+}
+
+.image{
+ width: 100%;
+ height: 100%;
+}
+
+.text-bg-dark {
+
+    color: #fff !important;
+    background-color: white !important;
+}
+
+.card-text{
+    text-shadow:1px 0 0#d8bfdf;
+    text-align: right;
+    color: #041433;
+}
+
+.card-title{
+   text-shadow: 0 0 2px #cab9dd;
+   font-size:24px;
+   display:flex;
+   justify-self:right;
+   text-align: right;
+   background:linear-gradient(#06157296, #1d335c, #4c2b55);
+   border-radius: 12px;
+   margin-top:10px;
+   padding:6px;
+   width:fit-content;
+   transition: 0.3s;
+   text-align: right;
+   color: #dfe2e7;
+}
+
+.info{
+    font-size:30px;
+   background:linear-gradient(#06157296, #1d335c, #4c2b55);
+   border-radius: 12px;
+   font-weight:bolder;
+   display:flex;
+   justify-self:right;
+   text-align: right;
+   margin-top:10px;
+   padding:10px;
+   text-align: right;
+   color: #b7bdc7;
+
+}
+
+.iparagraph{
+   font-size:19px;
+   font-weight:bold;
+   display:flex;
+   justify-self:center;
+   text-align: center;
+   margin-top:0;
+   padding:8px;
+   width:fit-content;
+   text-align: center;
+   color: #051b41;
+}
+
+
+.form{
+    
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    padding:5px;
+    flex-wrap: nowrap;
+    align-content: center;
+    justify-content: flex-end;
+    align-items: flex-end;
+    
+}
+
+.form-label{
+    width:fit-content;
+    display: flex;
+    align-items: end;
+    margin-top: 10px;
+    font-weight:bolder;
+    color: #041433;
+}
+
+.table{
+    display: flex;
+    padding: 20px;
+    text-align: center;
+    flex-direction: column;
+    align-content: stretch;
+    justify-content: center;
+    align-items:center;
+}
+
+.options{
+    text-align: right;
+}
+
+.Table1{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    width:50%;
+    height: auto;
+    border-color: #051b41;
+}
+.button{
+    font-size:20;
+    justify-content:center;
+    display: flex;
+    padding: 6px;
+    margin-top:10px;
+}
+.btn{ 
+    margin-bottom: 20px;
+     transition: 0.3s;
+     margin-left: 10px;
+     margin-left: 10px;
+     display: flex;  
+     justify-content:center;
+     background:linear-gradient(#42476196, #535c6b, #7a6281);
+     color: white;
+    
+}
+
+.btn:hover{
+    color:#041433;
+    transform: scale(0.9);
+}
+
+.tableContainer{
+     width: 80%;
+     height: 100%;
+     text-align: center;
+     justify-content: center;
+}
+
+tbody, td, tfoot, th, thead, tr {
+    border-color: inherit;
+    border-width: 0.5
+    ;}
+
+
+.rus{
+   font-size:25px;
+   background:linear-gradient(#06157296, #1d335c, #4c2b55);
+   border-radius: 12px;
+   font-weight:bolder;
+   display:flex;
+   justify-self:center;
+   text-align: center;
+   margin-top:25px;
+   margin-right:20px;
+   padding:20px;
+   text-align:center;
+   color: #b7bdc7;
+}
+
+.graph{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 20%;
+}
+
+.corn{
+   font-size:25px;
+   background:linear-gradient(#06157296, #1d335c, #4c2b55);
+   border-radius: 12px;
+   font-weight:bolder;
+   display:flex;
+   justify-self:center;
+   text-align: center;
+   margin-top:25px;
+   margin-right:20px;
+   padding:10px;
+   text-align: center;
+   color: #b7bdc7;
+}
+
+.chart-placeholder{
+
+height:250px;
+border:2px dashed #beb5d4;
+border-radius:15px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align: right;
+font-size:22px;
+color:rgb(2, 5, 51);
+
+}
+
+.historyTable{
+
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+
+}
+
+.historyTable th{
+
+background:#0b054b;
+color:white;
+padding:12px;
+
+}
+
+.historyTable td{
+padding:10px;
+border:1px solid #ddd;
+text-align:right;
+}
+.Footer{
+
+    margin-top: 100px;
+    padding: 50px 20px;
+    text-align: center;
+
+    background: linear-gradient(#1a1385,#612f66,#d8b8e0);
+
+    color: white;
+}
+
+.Footer-title{
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.Footer-text{
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.Footer-links{
+    margin-bottom: 25px;
+}
+
+.Footer-links a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    transition: .3s;
+}
+
+.Footer-links a:hover{
+    color: #d4d4ff;
+}
+
+.Footer hr{
+    width: 80%;
+    margin: 20px auto;
+    opacity: .3;
+}
+
+@media (max-width:768px){
+
+      body{
+        display:block;
+        padding:10px;
+    }
+    
+   
+ .nav{
+        display:flex;
+        flex-direction:row;
+        flex-wrap:wrap;
+        justify-content:left;
+        gap:5px;
+    }
+
+    .nav-link{
+        font-size:8px;
+        padding:0;
+    }
+
+    .logo{
+        width:18px;
+        height:18px;
+    }
+    .image{
+        width: 100%;
+        height: 100%;
+    }
+
+    .table{
+        width:30%;
+        display:block;
+        overflow-x:auto;
+    }
+
+    .form-select{
+        display: flex;
+        font-size: smaller;
+        margin-top: 2px;
+        margin-bottom: 2px;
+    }
+    .iparagraph{
+        text-align: center;
+        font-size: 10px;
+        margin: 0;
+    }
+    .info{
+        font-size: 10px;
+    }
+    .card-title{
+        font-size: 10px;
+    }
+    .card-text{
+        font-size: 10px;
+    }
+    .btn{
+
+        font-size: 10px;
+        align-items: center;
+        justify-content: center;
+    }
+    .button{
+        display: flex;
+
+        font-size: 20px;
+        align-items: center;
+        justify-content: center;
+    }
+    .form-label{
+        font-size:10px;
+        padding:1px;
+        margin-top: 1px;
+        margin-bottom: 1px;
+    }
+    .input{
+        font-size: 10px ;
+        width: 40px;
+        height: 10px;
+    }
+    .form-select{
+                font-size: 10px ;
+        width: 40px;
+        height: 10px;
+    }
+
+    .card-text{
+                font-size: 10px;
+        margin: 0;
+        margin-top:0 ;
+    
+    }
+
+    .table{
+        display: flex;
+        justify-content:center;
+        text-align: center;
+        align-items: center;
+        width: 10px;
+        height: 10px;
+    }
+}
