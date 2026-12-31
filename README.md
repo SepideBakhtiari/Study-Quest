@@ -71,7 +71,7 @@ The registration interface is currently visual only and does not yet support act
 ##  Screenshots
 
 ### Home Page
-![Home Page](screenshots/home.png)
+Screenshot 2026-08-11 011913.png
 
 ### Guest Entry Page
 ![Guest Entry Page](screenshots/guest-entry.png)
