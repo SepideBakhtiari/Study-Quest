@@ -79,6 +79,8 @@ The registration interface is currently visual only and does not yet support act
 ### Responsive Mobile View
 [![Responsive Mobile View](screenshots/mobile-view.png)](https://github.com/SepideBakhtiari/Study-Quest/blob/60fecfcae7deffcf4e4c440e27c16ed062656c42/Screenshot%202026-09-04%20125934.png)
 
+
+
 ### Footer
 ![Footer](screenshots/footer.png)
 
