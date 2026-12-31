@@ -1,0 +1,72 @@
+# StudyQuest 
+
+
+## About the Project
+
+StudyQuest is a web-based study platform designed to help students organize their subjects, track their study time, and make learning more engaging.
+
+Users can enter their subjects and receive a personalized study table where they can record their study hours, earn points, and track their total study time.
+
+The platform aims to introduce gamification into the learning process, making studying feel more interactive and motivating.
+
+StudyQuest originally started as a university project and was later expanded as a personal project to further develop my skills in HTML, CSS, and JavaScript.
+
+## Features
+
+### Available Features
+
+- **Subject Management:** Users can enter their subjects and generate an organized study table.
+- **Study Tracking:** Record study hours for each subject.
+- **Study Timer:** Use a stopwatch to track study sessions.
+- **Points System:** Earn points based on recorded study time.
+- **Total Study Time:** View the accumulated study time.
+- **Guest Access:** Use the main study features without creating an account.
+
+### Planned Features
+
+- **User Authentication:** Implement a functional registration and login system.
+- **Data Persistence:** Save user information, subjects, study activities, and points.
+- **Student Leaderboards:** Compete with students at similar academic levels.
+- **Personal Goals:** Set study goals and track achievements.
+- **Progress Tracking:** Visualize study habits and progress through charts.
+
+## Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+
+## Target Audience
+
+StudyQuest is designed for students of all educational levels, from elementary school students to university students and beyond.
+
+## Design & Motivation
+
+The idea behind StudyQuest came from my own challenges with studying and finding ways to make the learning process more manageable and motivating.
+
+The goal is to create a user-friendly environment that encourages consistency and organization while making studying more engaging.
+
+## Project Status
+
+StudyQuest is currently under development.
+
+Recent updates have focused on:
+
+- Improving the overall visual design.
+- Refining the page layout and structure.
+- Enhancing the landing page.
+- Improving the guest user experience.
+- Making the study planning and tracking experience more accessible.
+
+The registration interface is currently visual only and does not yet support actual account creation or data storage.
+
+## Future Plans
+
+- Complete the user registration and login system.
+- Implement persistent data storage.
+- Introduce competitive features and student leaderboards.
+- Add personal goal-setting functionality.
+- Develop progress charts and detailed study statistics.
+
+ ## Screenshots
+س
