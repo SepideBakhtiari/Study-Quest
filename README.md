@@ -69,4 +69,4 @@ The registration interface is currently visual only and does not yet support act
 - Develop progress charts and detailed study statistics.
 
  ## Screenshots
-س
+
