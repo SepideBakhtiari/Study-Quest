@@ -77,7 +77,7 @@ The registration interface is currently visual only and does not yet support act
 [![Guest Entry Page](screenshots/guest-entry.png)](https://github.com/SepideBakhtiari/Study-Quest/blob/855e19fd259452bb766ff0550a64c98eda766d8a/Screenshot%202026-08-16%20014101.png)
 
 ### Responsive Mobile View
-![Responsive Mobile View](screenshots/mobile-view.png)
+[![Responsive Mobile View](screenshots/mobile-view.png)](https://github.com/SepideBakhtiari/Study-Quest/blob/60fecfcae7deffcf4e4c440e27c16ed062656c42/Screenshot%202026-09-04%20125934.png)
 
 ### Footer
 ![Footer](screenshots/footer.png)
