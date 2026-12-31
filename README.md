@@ -68,5 +68,17 @@ The registration interface is currently visual only and does not yet support act
 - Add personal goal-setting functionality.
 - Develop progress charts and detailed study statistics.
 
- ## Screenshots
+##  Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Guest Entry Page
+![Guest Entry Page](screenshots/guest-entry.png)
+
+### Responsive Mobile View
+![Responsive Mobile View](screenshots/mobile-view.png)
+
+### Footer
+![Footer](screenshots/footer.png)
 
