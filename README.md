@@ -81,6 +81,8 @@ The registration interface is currently visual only and does not yet support act
 
 https://github.com/SepideBakhtiari/Study-Quest/blob/da134662eabbc45ae9e6de267da655adb5ac24e8/Screenshot%202026-09-04%20125947.png
 
+https://github.com/SepideBakhtiari/Study-Quest/blob/855e19fd259452bb766ff0550a64c98eda766d8a/Screenshot%202026-09-04%20130000.png
+
 ### Footer
 ![Footer](screenshots/footer.png)
 
